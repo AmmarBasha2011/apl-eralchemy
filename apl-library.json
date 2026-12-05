@@ -1,0 +1,20 @@
+{
+  "name": "eralchemy",
+  "package": "eralchemy",
+  "version": "1.0.0",
+  "title": "مكتبة eralchemy — مكتبة eralchemy للغة APL للغة APL",
+  "description": "مكتبة eralchemy للغة APL. كلمات عربية للغة APL تلف حزمة eralchemy.",
+  "entry": "eralchemy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eralchemy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eralchemy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eralchemy"
+}
