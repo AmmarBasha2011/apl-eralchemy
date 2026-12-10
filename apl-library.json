@@ -3,7 +3,7 @@
  "package": "eralchemy",
  "version": "1.0.0",
  "title": "مكتبة eralchemy للغة APL",
- "description": "مكتبة eralchemy للغة APL. كلمات عربية للغة APL تلف حزمة eralchemy.",
+ "description": "توليد مخططات العلاقات بين الكيانات بأسماء عربية: تحليل التعريفات ومعالجة أخطائها.",
  "entry": "eralchemy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
